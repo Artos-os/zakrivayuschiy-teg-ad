@@ -72,15 +72,30 @@ main {
   object-position: right center;
 }
 
-.card__image_1 { filter: contrast(0.9); }
-.card__image_2 { filter: sepia(0.5) brightness(0.85); }
-.card__image_3 { filter: saturate(3) contrast(1.5); }
-.card__image_4 { filter: hue-rotate(35deg) saturate(1.7); }
-.card__image_5 { filter: hue-rotate(110deg) saturate(0.7); }
-.card__image_6 { filter: sepia(0.8) contrast(1.1); }
-.card__image_7 { filter: blur(4px); }
-.card__image_8 { filter: hue-rotate(300deg) brightness(0.85); }
-
+.card__image_1 {
+  filter: contrast(0.9);
+}
+.card__image_2 {
+  filter: sepia(0.5) brightness(0.85);
+}
+.card__image_3 {
+  filter: saturate(3) contrast(1.5);
+}
+.card__image_4 {
+  filter: hue-rotate(35deg) saturate(1.7);
+}
+.card__image_5 {
+  filter: hue-rotate(110deg) saturate(0.7);
+}
+.card__image_6 {
+  filter: sepia(0.8) contrast(1.1);
+}
+.card__image_7 {
+  filter: blur(4px);
+}
+.card__image_8 {
+  filter: hue-rotate(300deg) brightness(0.85);
+}
 .card__label {
   position: absolute;
   inset-block-start: 25px;
@@ -131,11 +146,9 @@ main {
 .card__icon-button:focus {
   outline: none;
 }
-
 .card__icon-button:focus-visible {
   border-color: var(--accent-color);
 }
-
 .like-icon {
   display: block;
   inline-size: 39px;
@@ -168,15 +181,12 @@ main {
 .button:hover::before {
   transform: translateX(0);
 }
-
 .button:focus {
   outline: none;
 }
-
 .button:focus-visible {
   box-shadow: 2px 2px var(--accent-color);
 }
-
 .button__text,
 .button .disk-icon {
   position: relative;
@@ -226,7 +236,6 @@ main {
 .save-dialog::backdrop {
   background-color: rgb(0 0 0 / 0.75);
 }
-
 .save-dialog[open] {
   display: grid;
   gap: 30px;
@@ -261,7 +270,6 @@ main {
   .header {
     margin-block: 100px;
   }
-
   .card__label {
     inset-block-start: 23px;
     inset-inline-end: 13px;
@@ -270,7 +278,6 @@ main {
   .save-button {
     flex-direction: column;
   }
-
   .save-button .disk-icon {
     inline-size: 28px;
     block-size: 28px;
@@ -281,16 +288,13 @@ main {
   }
 }
 
-
 .header__logo:hover {
   text-decoration: underline;
 }
-
 .header__logo:focus-visible {
   outline: 2px solid var(--accent-color);
   outline-offset: 4px;
 }
-
 
 @media (width < 375px) {
   .header__logo {
